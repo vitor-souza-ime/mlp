@@ -95,7 +95,3 @@ pip install scikit-learn numpy
 * Conjunto de dados: [Iris Dataset - UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/iris)
 * Documentação: [scikit-learn MLPClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPClassifier.html)
 
----
-
-Você quer que eu também monte o `requirements.txt` correspondente ao projeto para incluir no repositório?
-```
